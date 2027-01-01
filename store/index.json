@@ -19,12 +19,12 @@
   {
    "id": "f95zone",
    "name": "F95zone",
-   "version": 1,
+   "version": 2,
    "author": "zulmeo",
    "own": true,
    "platform": "PC/Android",
    "source": "F95zone",
-   "desc": "Katalog langsung F95zone: cover, pencarian, unduh di aplikasi (login sekali bila link disembunyikan)",
+   "desc": "Katalog langsung F95zone: cover, pencarian, unduh di aplikasi (F95zone wajib login sekali di aplikasi, katalog tamu ditolak situsnya)",
    "feeds": [
     "https://f95zone.to/sam/latest_alpha/latest_data.php?cmd=list&cat=games&page=1&rows=90&sort=date",
     "https://f95zone.to/sam/latest_alpha/latest_data.php?cmd=list&cat=games&page=2&rows=90&sort=date",
