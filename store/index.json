@@ -17,6 +17,23 @@
    "file": "extensions/platinmods.json"
   },
   {
+   "id": "f95zone",
+   "name": "F95zone",
+   "version": 1,
+   "author": "zulmeo",
+   "own": true,
+   "platform": "PC/Android",
+   "source": "F95zone",
+   "desc": "Katalog langsung F95zone: cover, pencarian, unduh di aplikasi (login sekali bila link disembunyikan)",
+   "feeds": [
+    "https://f95zone.to/sam/latest_alpha/latest_data.php?cmd=list&cat=games&page=1&rows=90&sort=date",
+    "https://f95zone.to/sam/latest_alpha/latest_data.php?cmd=list&cat=games&page=2&rows=90&sort=date",
+    "https://f95zone.to/forums/games.2/index.rss",
+    "https://f95zone.to/forums/-/index.rss"
+   ],
+   "file": "extensions/f95zone.json"
+  },
+  {
    "id": "mod18",
    "name": "MOD 18+",
    "version": 1,
